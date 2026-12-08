@@ -1,4 +1,3 @@
-
 # Код пока что WIP
 import os
 import time
@@ -20,7 +19,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "8348705286:AAEyfq7xsT3U8PuMvxayfzQvVhc84Mld6
 
 #
 REQUIRED_CHAT_ID_CREATOR = -1003597742528
-REQUIRED_CHAT_ID_FLAKE =  -1001793978993
+REQUIRED_CHAT_ID_FLAKE = -1003597742528
 
 def is_member(user_id: int, chat_id: int) -> bool:
     try:
@@ -30,21 +29,6 @@ def is_member(user_id: int, chat_id: int) -> bool:
         print(f"Ошибка проверки членства в {chat_id}:", e)
         return False
 
-def require_podval(func):
-    def wrapper(message, *args, **kwargs):
-        thread_id = getattr(message, "message_thread_id", None)
-
-        if not is_member(message.from_user.id, REQUIRED_CHAT_ID_FLAKE):
-            bot.send_message(
-                chat_id=message.chat.id,
-                text='Чтобы пользоваться ботом, сначала подпишись на канал <a href="https://t.me/Cr3ators_Domain">Креейтора</a>',
-                message_thread_id=thread_id
-            )
-            return
-        return func(message, *args, **kwargs)
-    return wrapper
-
-
 def require_dymenko(func):
     def wrapper(message, *args, **kwargs):
         thread_id = getattr(message, "message_thread_id", None)
@@ -52,12 +36,27 @@ def require_dymenko(func):
         if not is_member(message.from_user.id, REQUIRED_CHAT_ID_CREATOR):
             bot.send_message(
                 chat_id=message.chat.id,
-                text='Чтобы пользоваться ботом, надо подписаться на канал <a href="https://t.me/Cr3ators_Domain">Креейтора</a>',
+                text='Чтобы пользоваться ботом, надо подписаться на канал <a href="https://t.me/Collect0rs_W0rld">Бота</a>',
                 message_thread_id=thread_id
             )
             return
         return func(message, *args, **kwargs)
     return wrapper
+
+def require_podval(func):
+    def wrapper(message, *args, **kwargs):
+        thread_id = getattr(message, "message_thread_id", None)
+
+        if not is_member(message.from_user.id, REQUIRED_CHAT_ID_FLAKE):
+            bot.send_message(
+                chat_id=message.chat.id,
+                text='Чтобы пользоваться ботом, надо подписаться на канал <a href="https://t.me/Collect0rs_W0rld">бота</a>',
+                message_thread_id=thread_id
+            )
+            return
+        return func(message, *args, **kwargs)
+    return wrapper
+
 
 def _thread_id_of(message):
     return getattr(message, "message_thread_id", None)
@@ -75,7 +74,7 @@ RARITY_WEIGHTS = {
     "Legendary": 1.5,
     "Special": 0.75,
     "FORGOTTEN": 0.25,
-    "Exclusive": -100
+    "Exclusive": 0
 }
 
 SCORE_WEIGHTS = {
@@ -593,7 +592,7 @@ def handle_start(message):
         '<a href="https://t.me/Collect0rs_W0rld">— Подписаться на канал бота -</a>\n \n'
         "<b>Бота создавали:</b>\n"
         '<a href="https://t.me/CR3ATORSDOMAIN">Креейтор</a>\n'
-        '<a href="https://t.me/@arqlei">Аркли</a>\n',
+        '<a href="https://t.me/arqlei">Аркли</a>\n',
     )
 
     bot.send_message(

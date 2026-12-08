@@ -21,8 +21,12 @@ if not BOT_TOKEN:
     exit(1)
 
 import os
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_FILE = os.path.join(BASE_DIR, "1kreb_data.json")
+
+# Bothost пробрасывает DATA_DIR=/app/data, если Volume подключен.
+# Если переменная не задана — используем текущую папку (для локальных тестов).
+DATA_DIR = os.getenv("DATA_DIR", ".")
+DATA_FILE = os.path.join(DATA_DIR, "1kreb_data.json")
+BACKUP_FILE = os.path.join(DATA_DIR, "1kreb_data.backup.json")
 
 #
 REQUIRED_CHAT_ID_CREATOR = -1003597742528

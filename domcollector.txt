@@ -15,7 +15,14 @@ import telebot.apihelper
 telebot.apihelper.proxy = {}
 
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8348705286:AAEyfq7xsT3U8PuMvxayfzQvVhc84Mld60Q")
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+if not BOT_TOKEN:
+    print("ОШИБКА: Переменная окружения BOT_TOKEN не задана!")
+    exit(1)
+
+import os
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_FILE = os.path.join(BASE_DIR, "1kreb_data.json")
 
 #
 REQUIRED_CHAT_ID_CREATOR = -1003597742528
@@ -62,7 +69,7 @@ def _thread_id_of(message):
     return getattr(message, "message_thread_id", None)
 
 
-COOLDOWN_SECONDS = 4 * 60 * 60
+COOLDOWN_SECONDS = 10
 DATA_FILE = "1kreb_data.json"
 
 

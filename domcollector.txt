@@ -73,7 +73,7 @@ def _thread_id_of(message):
     return getattr(message, "message_thread_id", None)
 
 
-COOLDOWN_SECONDS = 4 * 60 * 60 
+COOLDOWN_SECONDS = 1 * 60 * 60 
 DATA_FILE = "1kreb_data.json"
 
 

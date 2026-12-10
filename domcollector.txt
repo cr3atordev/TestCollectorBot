@@ -170,7 +170,6 @@ CARDS = [
     {"id": "bear5", "name": "BEAR5", "rarity": "Legendary", "image_url":"https://i.ibb.co/CL9d2WZ/962-2-20261118150031.png"},
     {"id": "nosok", "name": "НОСОК.", "rarity": "Exclusive", "image_url":"https://i.ibb.co/cKXVwsk9/962-2-20261118151025.png"},
     {"id": "sigil", "name": "Sigil", "rarity": "Special", "image_url":"https://i.ibb.co/R4hTyBy7/962-2-20261119012629.png"},
-    {"id": "monika", "name": "Monika", "rarity": "Mythic", "https://i.ibb.co/pr4MbmTf/962-2-20261120011907.png"},
     {"id": "tbb", "name": "Tears Before Bedtime", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/fz5LN1J7/962-2-20261123100546.png"},
     {"id": "alien", "name": "Alien", "rarity": "Mythic", "image_url":"https://i.ibb.co/LhdQB6Rj/962-2-20261124014102.png"},
     {"id": "alanw", "name": "Alan Wake", "rarity": "Mythic", "image_url":"https://i.ibb.co/DPmGCzzB/962-2-20261124021237.png"},
@@ -195,6 +194,7 @@ CARDS = [
     {"id": "gf", "name": "Girlfriend", "rarity": "Uncommon", "image_url":"https://i.ibb.co/9mB8S4WS/962-2-20261129163641.png"},
     {"id": "freddybear", "name": "Freddybear", "rarity": "Epic", "image_url":"https://i.ibb.co/NdRXyZhb/962-2-20261210234910.png"},
     {"id": "shadow", "name": "Shadow", "rarity": "Rare", "image_url":"https://i.ibb.co/qLsPgXgs/962-2-20261210235623.png"},
+    {"id": "monika", "name": "Monika", "rarity": "Mythic", "image_url":"https://i.ibb.co/pr4MbmTf/962-2-20261120011907.png"},
 
 ]
 

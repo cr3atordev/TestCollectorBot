@@ -106,25 +106,25 @@ CARDS = [
     {"id": "tox_springtrap", "name": "Toxic Springtrap", "rarity": "Special", "image_url":"https://i.ibb.co/5hYGFg8g/962-20260313001424.png"},
     {"id": "neometal", "name": "Neo Metal Sonic", "rarity": "Epic", "image_url":"https://i.ibb.co/M51yNyd1/962-20260313001812.png"},
     {"id": "faker", "name": "Faker", "rarity": "Rare", "image_url":"https://i.ibb.co/3YBWzNQR/962-20260313003311.png"},
-    {"id": "freddyfigure", "name": "Freddy Figure", "rarity": "Uncommon", "image_url":"https://i.ibb.co/0vP2sLr/962-20260313003700.png"},
+    {"id": "freddyfigure", "name": "Freddy Figure", "rarity": "Uncommon", "image_url":"https://i.ibb.co/4kjNvDt/962-2-20261211000413.png"},
     {"id": "infinite", "name": "Infinite", "rarity": "Mythic", "image_url":"https://i.ibb.co/sJmb3z3y/962-20260313004605.png"},
     {"id": "ghostface", "name": "Ghost Face", "rarity": "Mythic", "image_url":"https://i.ibb.co/YBxXsXfV/962-20260313005707.png"},
     {"id": "buddy", "name": "Buddy.", "rarity": "Special", "image_url":"https://i.ibb.co/DfVxjNg0/962-20260313010036.png"},
     {"id": "welcomeback", "name": "WELCOME BACK.", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/4R5JXDGR/962-20260313010716.png"},
     {"id": "mecha", "name": "Mecha", "rarity": "Special", "image_url":"https://i.ibb.co/P2tB0sS/962-20260316123131.png"},
-    {"id": "genesisX", "name": "Genesis X", "rarity": "Mythic", "image_url":"https://i.ibb.co/GQvvQVQb/962-20260316123752.png"},
+    {"id": "genesisX", "name": "Genesis X", "rarity": "Mythic", "image_url":"https://i.ibb.co/xSWfvXFJ/962-2-20261210234108.png"},
     {"id": "a01", "name": "A01", "rarity": "Mythic", "image_url":"https://i.ibb.co/ymvnqDGH/962-20260317013335.png"},
     {"id": "radicalrat", "name": "Radical Rat", "rarity": "Epic", "image_url":"https://i.ibb.co/Q3QjD9JX/962-20260317013626.png"},
     {"id": "blaze", "name": "Blaze", "rarity": "Rare", "image_url":"https://i.ibb.co/wZ1wtNsV/962-20260317014118.png"},
     {"id": "animatronic", "name": "The Animatronic", "rarity": "Legendary", "image_url":"https://i.ibb.co/BH6QQ7hN/962-20260317014725.png"},
     {"id": "execution", "name": "Execution", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/ns5mrML9/962-20260320104420.png"},
-    {"id": "phantom", "name": "Phantom", "rarity": "Rare", "image_url":"https://i.ibb.co/35Qh02YK/962-20260318220245.png"},
+    {"id": "phantom", "name": "The Phantoms", "rarity": "Rare", "image_url":"https://i.ibb.co/8nxT5txd/962-2-20261124223519.png"},
     {"id": "eggman", "name": "Eggman", "rarity": "Uncommon", "image_url":"https://i.ibb.co/TxjkRVLH/962-20260318220717.png"},
     {"id": "silver", "name": "Silver", "rarity": "Uncommon", "image_url":"https://i.ibb.co/xyHmQDQ/962-20260318220902.png"},
     {"id": "noli", "name": "Noli", "rarity": "Legendary", "image_url":"https://i.ibb.co/WWcHW4kH/962-20260403015059.png"},
     {"id": "project", "name": "The Project", "rarity": "Epic", "image_url":"https://i.ibb.co/tTqMk1cz/962-20260402103618-2.png"},
     {"id": "executioner", "name": "Executioner", "rarity": "Legendary", "image_url":"https://i.ibb.co/VcFw3fNX/962-20260403014602.png"},
-    {"id": "your.problem", "name": "YOUR.PROBLEM", "rarity": "Legendary", "image_url":"https://i.ibb.co/P2QL6mj/962-20260403014056.png"},
+    {"id": "your.problem", "name": "jx1dx1", "rarity": "Legendary", "image_url":"https://i.ibb.co/ym4tTDvR/962-2-20261128040311.png"},
     {"id": "blazebutholyfuck", "name": "Special Menu", "rarity": "Exclusive", "image_url": "https://i.ibb.co/396VLFL0/photo-2026-04-08-22-42-59.jpg"},
     {"id": "palpercy", "name": "Pal Percy", "rarity": "Mythic", "image_url":"https://i.ibb.co/F4zQ4Fg5/962-2-20260713031725.png"},
     {"id": "myers", "name": "The Shape", "rarity": "Mythic", "image_url":"https://i.ibb.co/MyLsPYyD/962-2-20260720023605.png"},
@@ -170,6 +170,31 @@ CARDS = [
     {"id": "bear5", "name": "BEAR5", "rarity": "Legendary", "image_url":"https://i.ibb.co/CL9d2WZ/962-2-20261118150031.png"},
     {"id": "nosok", "name": "НОСОК.", "rarity": "Exclusive", "image_url":"https://i.ibb.co/cKXVwsk9/962-2-20261118151025.png"},
     {"id": "sigil", "name": "Sigil", "rarity": "Special", "image_url":"https://i.ibb.co/R4hTyBy7/962-2-20261119012629.png"},
+    {"id": "monika", "name": "Monika", "rarity": "Mythic", "https://i.ibb.co/pr4MbmTf/962-2-20261120011907.png"},
+    {"id": "tbb", "name": "Tears Before Bedtime", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/fz5LN1J7/962-2-20261123100546.png"},
+    {"id": "alien", "name": "Alien", "rarity": "Mythic", "image_url":"https://i.ibb.co/LhdQB6Rj/962-2-20261124014102.png"},
+    {"id": "alanw", "name": "Alan Wake", "rarity": "Mythic", "image_url":"https://i.ibb.co/DPmGCzzB/962-2-20261124021237.png"},
+    {"id": "predator", "name": "Predator", "rarity": "Mythic", "image_url":"https://i.ibb.co/QFWG96wn/962-2-20261124215018.png"},
+    {"id": "screampunk", "name": "The Screampunk", "rarity": "Special", "image_url":"https://i.ibb.co/bMVsVKBM/962-2-20261124221041.png"},
+    {"id": "lol", "name": "Lolbit", "rarity": "Rare", "image_url":"https://i.ibb.co/1GY5xxnN/962-2-20261124221610.png"},
+    {"id": "mendo", "name": "Mendo", "rarity": "Uncommon", "image_url":"https://i.ibb.co/kVfhK4KZ/962-2-20261124223855.png"},
+    {"id": "carnie", "name": "Carnie", "rarity": "Special", "image_url":"https://i.ibb.co/Y7zPBQC0/962-2-20261124224258.png"},
+    {"id": "mraz", "name": "МРАЗЬ В ОГНЕ", "rarity": "Exclusive", "image_url":"https://i.ibb.co/bjvzRr81/962-2-20261124224509.png"},
+    {"id": "tipsy", "name": "Tipsy Bird", "rarity": "Special", "image_url":"https://i.ibb.co/zTqn5Shk/962-2-20261126032635.png"},
+    {"id": "browboy", "name": "Browboy", "rarity": "Special", "image_url":"https://i.ibb.co/ZRc1Ccdq/962-2-20261126032932.png"},
+    {"id": "yuri", "name": "Yuri", "rarity": "Mythic", "image_url":"https://i.ibb.co/mCk5m3vN/962-2-20261126033434.png"},
+    {"id": "frostbear", "name": "Freddy Frostbear", "rarity": "Legendary", "image_url":"https://i.ibb.co/Ld0qYXd5/962-2-20261126040541.png"},
+    {"id": "plus", "name": "Freddy PLUS", "rarity": "Special", "image_url":"https://i.ibb.co/HfN5cRQ2/962-2-20261128034941.png"},
+    {"id": "baldi", "name": "Baldi", "rarity": "Rare", "image_url":"https://i.ibb.co/vCWFXrFD/962-2-20261128035406.png"},
+    {"id": "ollie", "name": "Ollie", "rarity": "Rare", "image_url":"https://i.ibb.co/tp3XZRyB/962-2-20261128042058.png"},
+    {"id": "bacteria", "name": "???", "rarity": "Mythic", "image_url":"https://i.ibb.co/8nv64K9b/962-2-20261128044700.png"},
+    {"id": "captainclark", "name": "???", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/ZRzHmBfK/962-2-20261129031305.png"},
+    {"id": "ralph", "name": "Ralph?", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/rNWmqHr/962-2-20261129161014.png"},
+    {"id": "costume", "name": "Costume.", "rarity": "Special", "image_url":"https://i.ibb.co/yDfmb69/962-2-20261129162332.png"},
+    {"id": "mrv", "name": "Mr. Virtual", "rarity": "Legendary", "image_url":"https://i.ibb.co/3mdbyngL/962-2-20261129162931.png"},
+    {"id": "gf", "name": "Girlfriend", "rarity": "Uncommon", "image_url":"https://i.ibb.co/9mB8S4WS/962-2-20261129163641.png"},
+    {"id": "freddybear", "name": "Freddybear", "rarity": "Epic", "image_url":"https://i.ibb.co/NdRXyZhb/962-2-20261210234910.png"},
+    {"id": "shadow", "name": "Shadow", "rarity": "Rare", "image_url":"https://i.ibb.co/qLsPgXgs/962-2-20261210235623.png"},
 
 ]
 
@@ -182,7 +207,7 @@ EVENT_CARDS = [
 
 
 EVO_CARDS = [
-        {"id": "imp_infinite", "name": "Samurai Infinite", "rarity": "Improved", "image_url":"https://i.ibb.co/23Pf8TtT/962-20260313005139.png"},
+        {"id": "imp_infinite", "name": "Samurai Infinite", "rarity": "Improved", "image_url":"https://i.ibb.co/fVz9vHVZ/962-2-20261210223332.png"},
         {"id": "blightedanimatronic", "name": "Blighted Animatronic", "rarity": "Improved", "image_url":"https://i.ibb.co/qYzxF0rG/962-20260626015505.png"},
         {"id": "classic2011x", "name": "Classic 2011x", "rarity": "Improved", "image_url":"https://i.ibb.co/zWQz2Gz6/962-2-20260726163746.png"},
         {"id": "saint_solis", "name": "St. Solis EXE", "rarity": "Improved", "image_url":"https://i.ibb.co/KxBSQxjr/962-20260402102055.png"},
@@ -194,6 +219,8 @@ EVO_CARDS = [
         {"id": "areajason", "name": "Area 51 Jason", "rarity": "Improved", "image_url":"https://i.ibb.co/20HTynqd/962-2-20261013013530.png"},
         {"id": "odium", "name": "Odium Brutum", "rarity": "Improved", "image_url":"https://i.ibb.co/0j0qXvcR/962-2-20261014032037.png"},
         {"id": "salvation", "name": "Salvation Valem", "rarity": "Improved", "image_url":"https://i.ibb.co/zhBjSyDs/962-2-20261015172337.png"},
+        {"id": "justmonika", "name": "Just Monika", "rarity": "Improved", "image_url":"https://i.ibb.co/BKLDRJV8/962-2-20261120012553.png"},
+        {"id": "beast", "name": "BEAST", "rarity": "Improved", "image_url":"https://i.ibb.co/Wb6q5qb/962-2-20261211000308.png"},
 ]
 
 
@@ -236,9 +263,10 @@ EVOLUTIONS_BY_NAME = {
     "Withered Freddy": "Golden Freddy",
     "Kolossos": "Forest Kolossos",
     "Ennard": "Molten Freddy",
-    "The Slasher": "Area 51 Jason",
     "Brutum": "Odium Brutum",
-    "Valem": "Salvation Valem"
+    "Valem": "Salvation Valem",
+    "Monika": "Just Monika",
+    "Inkfell": "BEAST",
 }
 
 

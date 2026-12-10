@@ -165,7 +165,7 @@ CARDS = [
     {"id": "shao", "name": "Shao Kahn", "rarity": "Mythic", "image_url":"https://i.ibb.co/p6xMKSqJ/2147483648-211482.jpg"},
     {"id": "creation", "name": "Creation", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/WWq5szcY/962-2-20261022234320.png"},
     {"id": "coffee", "name": "Coffee", "rarity": "Special", "image_url":"https://i.ibb.co/9kH17mVq/962-2-20261104032847.png"},
-    {"id": "b0n", "name": ""Bon"", "rarity": "Special", "image_url":"https://i.ibb.co/ynZsV1xs/962-2-20261118112522.png"},
+    {"id": "b0n", "name": "Bon.", "rarity": "Special", "image_url":"https://i.ibb.co/ynZsV1xs/962-2-20261118112522.png"},
     {"id": "bon", "name": "Bon", "rarity": "Legendary", "image_url":"https://i.ibb.co/V0LWKYsR/962-2-20261118145521.png"},
     {"id": "bear5", "name": "BEAR5", "rarity": "Legendary", "image_url":"https://i.ibb.co/CL9d2WZ/962-2-20261118150031.png"},
     {"id": "nosok", "name": "НОСОК.", "rarity": "Exclusive", "image_url":"https://i.ibb.co/cKXVwsk9/962-2-20261118151025.png"},

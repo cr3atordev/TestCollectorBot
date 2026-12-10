@@ -93,10 +93,11 @@ SCORE_WEIGHTS = {
     "Rare": 25,
     "Epic": 100,
     "Mythic": 250,
+    "Improved": 500,
     "Legendary": 500,
     "Special": 1000,
     "FORGOTTEN": 5000,
-    "Exclusive": 7500,
+    "Exclusive": 0,
 }
 
 
@@ -161,6 +162,14 @@ CARDS = [
     {"id": "cainex", "name": "Caine X", "rarity": "Special", "image_url":"https://i.ibb.co/BHCxv9rT/962-2-20261015175336.png"},
     {"id": "pest", "name": "Pest", "rarity": "Epic", "image_url":"https://i.ibb.co/rG0QXvKr/962-2-20261015190252.png"},
     {"id": "guillotina", "name": "Guillotina", "rarity": "Epic", "image_url":"https://i.ibb.co/wFN8jBPH/962-2-20261015190816.png"},
+    {"id": "shao", "name": "Shao Kahn", "rarity": "Mythic", "image_url":"https://i.ibb.co/p6xMKSqJ/2147483648-211482.jpg"},
+    {"id": "creation", "name": "Creation", "rarity": "FORGOTTEN", "image_url":"https://i.ibb.co/WWq5szcY/962-2-20261022234320.png"},
+    {"id": "coffee", "name": "Coffee", "rarity": "Special", "image_url":"https://i.ibb.co/9kH17mVq/962-2-20261104032847.png"},
+    {"id": "b0n", "name": ""Bon"", "rarity": "Special", "image_url":"https://i.ibb.co/ynZsV1xs/962-2-20261118112522.png"},
+    {"id": "bon", "name": "Bon", "rarity": "Legendary", "image_url":"https://i.ibb.co/V0LWKYsR/962-2-20261118145521.png"},
+    {"id": "bear5", "name": "BEAR5", "rarity": "Legendary", "image_url":"https://i.ibb.co/CL9d2WZ/962-2-20261118150031.png"},
+    {"id": "nosok", "name": "НОСОК.", "rarity": "Exclusive", "image_url":"https://i.ibb.co/cKXVwsk9/962-2-20261118151025.png"},
+    {"id": "sigil", "name": "Sigil", "rarity": "Special", "image_url":"https://i.ibb.co/R4hTyBy7/962-2-20261119012629.png"},
 
 ]
 
@@ -697,7 +706,7 @@ def handle_case(message):
 
     last_case = data.get("last_case", {}).get(user_id, 0)
     now = int(time.time())
-    COOLDOWN_SECONDS_LOCAL = 21600
+    COOLDOWN_SECONDS_LOCAL = 10
 
 
     if user.username:
@@ -710,7 +719,7 @@ def handle_case(message):
         "<b>Представь забавную картинку с кроликом показывающим на часы на которых видно что до следующей карты тебе ждать еще {m} минут и {s} секунд.</b>",
         "<b>Надеюсь, {m} минут и {s} секунд потерпеть это в твоих силах.</b>",
         "<b>Ииии... {m} минут и {s} секунд остается до релиза Форг-- ой то есть до следующей карты!</b>",
-        "<b>Пэйдэй через {m} минут и {s} секунд.</b>"
+        "<b>Пэйдэй через {m} минут и {s} секунд.</b>",
         "<b>{m} minutes {s} second until the party</b>",
         "<b>Кролики велели подождать тебе еще {m} минут и {s} секунд</b>",
     ]
@@ -779,10 +788,12 @@ def handle_case(message):
         f'<blockquote>{user_display} | И твоя новая карта...</blockquote>\n<b>{name} - {rarity}</b>\n',
         f'<blockquote>{user_display} | Я тебе притащил карту!</blockquote>\n<b>{name} - {rarity}</b>\n',
         f'<blockquote>{user_display} | Держи еще одну карту:</blockquote>\n<b>{name} - {rarity}</b>\n',
-        f'<blockquote>{user_display} | И твоя новая СТРАААШНАЯ карта...</blockquote>\n<b>{name} - {rarity}</b>\n',
-        f'<blockquote>{user_display} | BVI!</blockquote>\n<b>{name} - {rarity}</b>\n',
-        f'<blockquote>{user_display} | HERE\'S JOHNNY!</blockquote>\n<b>{name} - {rarity}</b>\n', # Исправлено здесь
-        f'<blockquote>{user_display} | The fog approaches.</blockquote>\n<b>{name} - {rarity}</b>\n'
+        f'<blockquote>{user_display} | И твоя новая карта...</blockquote>\n<b>{name} - {rarity}</b>\n',
+        f'<blockquote>{user_display} | HIIIIII!!!!</blockquote>\n<b>{name} - {rarity}</b>\n',
+        f'<blockquote>{user_display} | HERE\'S JOHNNY!</blockquote>\n<b>{name} - {rarity}</b>\n',
+        f'<blockquote>{user_display} | The fog approaches.</blockquote>\n<b>{name} - {rarity}</b>\n',
+        f'<blockquote>{user_display} | Новый [/pull] новые [cards]</blockquote>\n<b>{name} - {rarity}</b>\n',
+        f'<blockquote>{user_display} | Хо-хо-хо!</blockquote>\n<b>{name} - {rarity}</b>\n',
     ]
 
     duplicate_texts = [
@@ -790,10 +801,11 @@ def handle_case(message):
         "<b>Ранее ты уже получил эту карту... не забудь проверить, не потерпела ли она импрув за твоей спиной!</b>",
         "<b>Она уже есть у тебя.. Пока что без осколков.</b>",
         "<b>Повторка, предлагаю ее отдать тому, кому нужнее.</b>\n <i>(Псс, это делается через команду /gift)</i>",
-        "<b>Повезет в следующий раз...</b>"
-        "<b>Похоже, что кто-то выбрал ГАДОСТЬ.</b>"
-        "<b>Нечего интересного. А знаешь почему? Это повторка</b>"
-        "<b>Better luck next time.</b>"
+        "<b>Повезет в следующий раз...</b>",
+        "<b>Похоже, что кто-то выбрал ГАДОСТЬ.</b>",
+        "<b>Нечего интересного. А знаешь почему? Это повторка</b>",
+        "<b>Better luck next time.</b>",
+        "<b>Эхххх...Повторка...</b>",
     ]
 
     caption = random.choice(drop_texts).format(name=card["name"], rarity=rarity)
@@ -876,7 +888,7 @@ def handle_top(message):
     users = data.get("users", {})
     top_users = sort_users_for_top(users)[:20]
 
-    header = "<b>| 🎃 The greatest collectioners 🎃 |</b>\n"
+    header = "<b>| ❄ The greatest collectioners ❄ |</b>\n"
     lines = []
     for i, u in enumerate(top_users, start=1):
         display_name = u.get("name") or f'User {u.get("id")}'
@@ -1086,7 +1098,7 @@ def handle_skvad(message):
     thread_id = _thread_id_of(message)
 
     text = (
-        '<i>Похоже, что кто-то заинтересован в просмотре собственной коллекции</i>\n'
+        '<i>👀 | Похоже, что кто-то заинтересован в просмотре собственной коллекции</i>\n'
         '<blockquote><b>Редкости:</b>\nUncommon — /uncommon\nRare — /rare\nEpic — /epic\nLegendary — /legendary\nMythic — /mythic\nSpecial — /special\nFORGOTTEN — /forgotten\nImproved — /improved\nЭксклюзивные карты — /exclusive\nEvent — /event\n\n<b>Прочее:</b>\n/raritycount - Вызов счетчика карт\n/card "ID карты" - Просмотр одной конкретной карты</blockquote>'
     )
 
@@ -1337,7 +1349,7 @@ def handle_card(message):
     if len(args) < 2:
         bot.send_message(
             message.chat.id,
-            "【⚠️】• Использование: /card [ID карты]",
+            "⚠️ | Использование: /card [ID карты]",
             message_thread_id=thread_id,
             parse_mode="HTML"
         )
@@ -1362,7 +1374,7 @@ def handle_card(message):
     if not card:
         bot.send_message(
             message.chat.id,
-            f"【⚠️】• Карта с ID {card_id} не найдена в базе",
+            f"⚠️ | Карта с ID {card_id} не найдена в базе",
             message_thread_id=thread_id
         )
         return
@@ -1443,7 +1455,7 @@ def handle_profile(message):
     if not is_member(target_user.id, message.chat.id):
         bot.send_message(
             chat_id=message.chat.id,
-            text="【⛔】• Пользователь не состоит в чате",
+            text="⚠️ | Пользователь не состоит в чате",
             message_thread_id=thread_id
         )
         return
@@ -1498,19 +1510,19 @@ def handle_profile(message):
     )
 
     caption = (
-        f"<b>КАРТОЧКА ПОЛЬЗОВАТЕЛЯ:</b>\n"
+        f"<b>⛄ | Карта пользователя</b>\n"
         f"<i>Пользователь:</i> {username}\n"
         f"<i>Место в рейтинге:</i> {rank if rank else '—'}\n\n"
         f"<i>Всего осколков:</i> {score}\n"
         f"<i>Постоянные карты:</i> {total_cards}\n"
         f"<i>Карт, потерпевших импрув:</i> {total_evo}\n"
         f"<i>Ивентовые карты:</i> {events_u}\n\n"
-        f"<b>Описание:</b>\n<blockquote>{description}</blockquote>"
+        f"<b>📃 | Описание:</b>\n<blockquote>{description}</blockquote>"
     )
 
     if fav_id and str(fav_id) in CARD_BY_ID and u.get("cards", {}).get(fav_id, 0) > 0:
         fav_card = CARD_BY_ID[str(fav_id)]
-        fav_caption = caption + f"\n\n❤️ <b>Любимая карта:</b> {fav_card['name']} ({fav_card['rarity']})"
+        fav_caption = caption + f"\n\n💘 | <b>Любимая карта:</b> {fav_card['name']} ({fav_card['rarity']})"
         url = fav_card.get("image_url")
         if url:
             try:
@@ -1534,7 +1546,7 @@ def handle_profile(message):
     else:
         bot.send_message(
             chat_id=message.chat.id,
-            text=caption + "\n❤️ Любимая карта: — не выбрана —",
+            text=caption + "\n💘 | Любимая карта: — не выбрана —",
             parse_mode="HTML",
             message_thread_id=thread_id
         )
@@ -1556,7 +1568,7 @@ def set_description_cmd(message):
     if len(args) < 2:
         bot.send_message(
             message.chat.id,
-            "【⚠️】• Использование: /setdesc [текст описания]",
+            "⚠️ | Использование: /setdesc [текст описания]",
             message_thread_id=thread_id
         )
         return
@@ -1566,7 +1578,7 @@ def set_description_cmd(message):
     if len(desc) > 200:
         bot.send_message(
             message.chat.id,
-            "【⚠️】• Описание слишком длинное. Максимум 200 символов.",
+            "⚠️ | Описание слишком длинное. Максимум 200 символов.",
             message_thread_id=thread_id
         )
         return
@@ -1574,7 +1586,7 @@ def set_description_cmd(message):
     if message.from_user.id != user.id:
         bot.send_message(
             message.chat.id,
-            "【⛔】• Ты не можешь менять чужое описание",
+            "⚠️ | Ты не можешь менять чужое описание",
             message_thread_id=thread_id
         )
         return
@@ -1583,7 +1595,7 @@ def set_description_cmd(message):
     save_data_atomic(data)
     bot.send_message(
         message.chat.id,
-        "✅ Описание обновлено!",
+        "✅ | Описание обновлено!",
         message_thread_id=thread_id
     )
 
@@ -1601,7 +1613,7 @@ def set_favorite_cmd(message):
     if len(args) < 2:
         bot.send_message(
             message.chat.id,
-            "【⚠️】• Использование: /setfav [ID карты]",
+            "⚠️ | Использование: /setfav [ID карты]",
             message_thread_id=thread_id
         )
         return
@@ -1618,7 +1630,7 @@ def set_favorite_cmd(message):
     if message.from_user.id != user.id:
         bot.send_message(
             message.chat.id,
-            "【⛔】• Ты не можешь менять чужую любимую карту",
+            "⚠️ | Ты не можешь менять чужую любимую карту",
             message_thread_id=thread_id
         )
         return
@@ -1627,7 +1639,7 @@ def set_favorite_cmd(message):
     save_data_atomic(data)
     bot.send_message(
         message.chat.id,
-        f"✅ Любимая карта установлена: {CARD_BY_ID[card_id]['name']}",
+        f"✅ | Любимая карта установлена: {CARD_BY_ID[card_id]['name']}",
         message_thread_id=thread_id
     )
 
@@ -1641,19 +1653,19 @@ def is_admin(user_id: int) -> bool:
 @bot.message_handler(commands=["add"])
 def handle_giftenko(message):
     if message.from_user.id not in ADMIN_IDS:
-        bot.reply_to(message, "【⛔】• У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     args = message.text.split()
     if len(args) != 3:
-        bot.reply_to(message, "【⚠️】• Используй: /add <telegram_id> <card_id>")
+        bot.reply_to(message, "⚠️ | Используй: /add <telegram_id> <card_id>")
         return
 
     target_id, card_id = args[1], args[2]
 
     card = next((c for c in CARDS + EVENT_CARDS if str(c["id"]) == str(card_id)), None)
     if not card:
-        bot.reply_to(message, f"【⚠️】• Карта с id {card_id} не найдена")
+        bot.reply_to(message, f"⚠️ | Карта с id {card_id} не найдена")
         return
 
     data = load_data()
@@ -1670,7 +1682,7 @@ def handle_giftenko(message):
         save_data_atomic(data)
         bot.reply_to(
             message,
-            f"【🎁】• Повторная карта {card['name']} ({card['rarity']}) выдана пользователю {target_id}\nосколки не начислены"
+            f"🎁 | Повторная карта {card['name']} ({card['rarity']}) выдана пользователю {target_id}\nосколки не начислены"
         )
     else:
         rarity = card["rarity"]
@@ -1683,19 +1695,19 @@ def handle_giftenko(message):
 
         bot.reply_to(
             message,
-            f"【🎁】• Карта {card['name']} ({rarity}) успешно выдана пользователю {target_id}\n+{score} осколков"
+            f"🎁 | Карта {card['name']} ({rarity}) успешно выдана пользователю {target_id}\n+{score} осколков"
         )
 
 
 @bot.message_handler(commands=["take"])
 def handle_takeenko(message):
     if message.from_user.id not in ADMIN_IDS:
-        bot.reply_to(message, "【⛔】• У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     args = message.text.split()
     if len(args) != 3:
-        bot.reply_to(message, "【⚠️】• Используй: /take <telegram_id> <card_id>")
+        bot.reply_to(message, "⚠️ | Используй: /take <telegram_id> <card_id>")
         return
 
     target_id, card_id = args[1], args[2]
@@ -1704,12 +1716,12 @@ def handle_takeenko(message):
     users = data.setdefault("users", {})
     target_user = users.get(target_id)
     if not target_user:
-        bot.reply_to(message, f"【⚠️】• Пользователь {target_id} не найден")
+        bot.reply_to(message, f"⚠️ | Пользователь {target_id} не найден")
         return
 
     user_cards = target_user.get("cards", {})
     if card_id not in user_cards or user_cards[card_id] <= 0:
-        bot.reply_to(message, f"【⚠️】• У пользователя {target_id} нет карты {card_id}")
+        bot.reply_to(message, f"⚠️ | У пользователя {target_id} нет карты {card_id}")
         return
 
     user_cards[card_id] -= 1
@@ -1735,12 +1747,12 @@ def handle_takeenko(message):
 @bot.message_handler(commands=["reset"])
 def handle_resetenko(message):
     if message.from_user.id not in ADMIN_IDS:
-        bot.reply_to(message, "【⛔】• У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     args = message.text.split()
     if len(args) != 2:
-        bot.reply_to(message, "【⚠️】• Используй: /resetenko <telegram_id>")
+        bot.reply_to(message, "⚠️ | Используй: /resetenko <telegram_id>")
         return
 
     target_id = args[1]
@@ -1749,7 +1761,7 @@ def handle_resetenko(message):
     users = data.setdefault("users", {})
     target_user = users.get(target_id)
     if not target_user:
-        bot.reply_to(message, f"【⚠️】• Пользователь {target_id} не найден")
+        bot.reply_to(message, f"⚠️ | Пользователь {target_id} не найден")
         return
 
     target_user["cards"] = {}
@@ -1761,7 +1773,7 @@ def handle_resetenko(message):
 @bot.message_handler(commands=["allcards"])
 def handle_allcardsenko(message):
     if message.from_user.id not in ADMIN_IDS:
-        bot.reply_to(message, "【⛔】• У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     EVENT_CARDS_IDS = {c["id"] for c in EVENT_CARDS}
@@ -1797,7 +1809,7 @@ def handle_allcardsenko(message):
 
     lines = [f"{c['id']} — {c['name']} ({c.get('rarity','?')})" for c in filtered]
 
-    header = "📋 Все карты (повседневные + ивентовые):\n\n"
+    header = "📋 | Все карты (повседневные + ивентовые):\n\n"
     max_chunk = 3500
     chunk = header
     for line in lines:
@@ -1825,7 +1837,7 @@ def handle_allcardsenko(message):
 @bot.message_handler(commands=["admhelp"])
 def handle_admhelp(message):
     if message.from_user.id not in ADMIN_IDS:
-        bot.reply_to(message, "【⛔】• У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     text = (
@@ -1861,19 +1873,19 @@ def handle_admhelp(message):
 @bot.message_handler(commands=["massgive_loud"])
 def massgive_loud(message):
     if not is_admin(message.from_user.id):
-        bot.reply_to(message, "⛔ У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     args = message.text.split()
     if len(args) < 2:
-        bot.reply_to(message, "⚠ Использование: /massgive_loud <card_id>")
+        bot.reply_to(message, "⚠️ | Использование: /massgive_loud <card_id>")
         return
 
     card_id = args[1]
     card = CARD_BY_ID.get(card_id)
 
     if not card:
-        bot.reply_to(message, f"⚠ Карта с ID {card_id} не найдена")
+        bot.reply_to(message, f"⚠️ | Карта с ID {card_id} не найдена")
         return
 
     rarity = card["rarity"]
@@ -1902,7 +1914,7 @@ def massgive_loud(message):
         try:
             bot.send_message(
                 uid,
-                f"🎁 Массовая раздача! Ты получил карту: {card['name']} ({rarity})!"
+                f"🎁 | Массовая раздача! Ты получил карту: {card['name']} ({rarity})!"
             )
         except:
             pass
@@ -1925,19 +1937,19 @@ def massgive_loud(message):
 @bot.message_handler(commands=["massgive_silent"])
 def massgive_silent(message):
     if not is_admin(message.from_user.id):
-        bot.reply_to(message, "⛔ У тебя нет прав для этой команды")
+        bot.reply_to(message, "❌ | У тебя нет прав для этой команды")
         return
 
     args = message.text.split()
     if len(args) < 2:
-        bot.reply_to(message, "⚠ Использование: /massgive_silent <card_id>")
+        bot.reply_to(message, "⚠️ | Использование: /massgive_silent <card_id>")
         return
 
     card_id = args[1]
     card = CARD_BY_ID.get(card_id)
 
     if not card:
-        bot.reply_to(message, f"⚠ Карта с ID {card_id} не найдена")
+        bot.reply_to(message, f"⚠️ | Карта с ID {card_id} не найдена")
         return
 
     rarity = card["rarity"]
@@ -1958,7 +1970,7 @@ def massgive_silent(message):
 
     save_data_atomic(data)
 
-    bot.reply_to(message, f"✅ Тихая массовая раздача карты {card_id} выполнена.")
+    bot.reply_to(message, f"✅ | Тихая массовая раздача карты {card_id} выполнена.")
 
 
 @bot.message_handler(commands=["settopic"])
@@ -1973,7 +1985,7 @@ def set_topic_cmd(message):
         if member.status != "creator":
             bot.send_message(
                 chat_id,
-                "❗ Только создатель чата может устанавливать тему.",
+                "❗ | Только создатель чата может устанавливать тему.",
                 parse_mode="HTML"
             )
             return
@@ -1997,7 +2009,7 @@ def set_topic_cmd(message):
 
         bot.send_message(
             chat_id,
-            "✅ Тема установлена.\nБот теперь работает в этом чате (темы отсутствуют).",
+            "✅ | Тема установлена.\nБот теперь работает в этом чате (темы отсутствуют).",
             parse_mode="HTML"
         )
         return
@@ -2006,7 +2018,7 @@ def set_topic_cmd(message):
     if thread_id is None:
         bot.send_message(
             chat_id,
-            "❗ Эту команду нужно использовать внутри темы форума.",
+            "❗ | Эту команду нужно использовать внутри темы форума.",
             parse_mode="HTML"
         )
         return
@@ -2017,7 +2029,7 @@ def set_topic_cmd(message):
 
     bot.send_message(
         chat_id,
-        f"✅ Тема установлена.\nТеперь бот работает только здесь.\n\nID темы: <code>{thread_id}</code>",
+        f"✅ | Тема установлена.\nТеперь бот работает только здесь.\n\nID темы: <code>{thread_id}</code>",
         parse_mode="HTML",
         message_thread_id=thread_id
     )
@@ -2035,7 +2047,7 @@ def unset_topic_cmd(message):
         if member.status != "creator":
             bot.send_message(
                 chat_id,
-                "❗ Только создатель чата может отключить тему.",
+                "❗ | Только создатель чата может отключить тему.",
                 parse_mode="HTML"
             )
             return
@@ -2052,13 +2064,13 @@ def unset_topic_cmd(message):
 
         bot.send_message(
             chat_id,
-            "✅ Тема откреплена.\nБот снова работает в любом месте чата.",
+            "✅ | Тема откреплена.\nБот снова работает в любом месте чата.",
             parse_mode="HTML"
         )
     else:
         bot.send_message(
             chat_id,
-            "ℹ️ Для этого чата не была установлена тема.",
+            "ℹ️ | Для этого чата не была установлена тема.",
             parse_mode="HTML"
         )
 

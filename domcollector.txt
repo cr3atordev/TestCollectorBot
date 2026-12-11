@@ -176,7 +176,7 @@ CARDS = [
     {"id": "predator", "name": "Predator", "rarity": "Mythic", "image_url":"https://i.ibb.co/QFWG96wn/962-2-20261124215018.png"},
     {"id": "screampunk", "name": "The Screampunk", "rarity": "Special", "image_url":"https://i.ibb.co/bMVsVKBM/962-2-20261124221041.png"},
     {"id": "lol", "name": "Lolbit", "rarity": "Rare", "image_url":"https://i.ibb.co/1GY5xxnN/962-2-20261124221610.png"},
-    {"id": "mendo", "name": "Mendo", "rarity": "Uncommon", "image_url":"https://i.ibb.co/kVfhK4KZ/962-2-20261124223855.png"},
+    {"id": "mendo", "name": "Mendo", "rarity": "Uncommon", "image_url":"https://i.postimg.cc/SQrx3wsq/Bez-nazvania962-Vosstanovlennyj2-20261124223855-(2).png"},
     {"id": "carnie", "name": "Carnie", "rarity": "Special", "image_url":"https://i.ibb.co/Y7zPBQC0/962-2-20261124224258.png"},
     {"id": "mraz", "name": "МРАЗЬ В ОГНЕ", "rarity": "Exclusive", "image_url":"https://i.ibb.co/bjvzRr81/962-2-20261124224509.png"},
     {"id": "tipsy", "name": "Tipsy Bird", "rarity": "Special", "image_url":"https://i.ibb.co/zTqn5Shk/962-2-20261126032635.png"},
